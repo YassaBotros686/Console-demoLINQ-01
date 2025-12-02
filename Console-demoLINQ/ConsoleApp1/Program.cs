@@ -20,7 +20,7 @@ namespace ConsoleApp1
             //x = "yohana";
             #endregion
             //extentin
-            //int x = 12345;
+            //int x = 12345;   
             //int y = x.ReverceNumber();
             //Console.WriteLine(y);
             #region
